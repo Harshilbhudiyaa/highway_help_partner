@@ -152,7 +152,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
                     android:gravity="center"
-                    android:text="By continuing, you agree to our Terms  Privacy"
+                    android:text="By continuing, you agree to our Terms &amp; Privacy"
                     android:textColor="#94A3B8"
                     android:textSize="12sp" />
             </LinearLayout>
