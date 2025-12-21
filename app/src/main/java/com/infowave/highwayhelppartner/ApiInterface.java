@@ -1,6 +1,7 @@
 package com.infowave.highwayhelppartner;
 
 import retrofit2.Call;
+import retrofit2.http.Body;
 import retrofit2.http.Field;
 import retrofit2.http.FormUrlEncoded;
 import retrofit2.http.GET;
@@ -30,8 +31,13 @@ public interface ApiInterface {
             @Field("vehicle_type") String vehicleType,
             @Field("language") String language,
             @Field("state") String state,
-            @Field("city") String city
+            @Field("city") String city,
+            @Field("profile_image") String profileImageBase64
     );
+
+    // NEW: UI translation proxy (server calls Google)
+    @POST("translate_ui.php")
+    Call<JsonObject> translateUi(@Body JsonObject body);
 
     // 3. VERIFY OTP
     @FormUrlEncoded

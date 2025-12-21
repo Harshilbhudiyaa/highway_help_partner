@@ -269,8 +269,8 @@
                     android:layout_marginBottom="14dp"
                     app:chipSpacingHorizontal="10dp"
                     app:chipSpacingVertical="10dp"
-                    app:selectionRequired="true"
-                    app:singleSelection="true" />
+                    app:singleSelection="false"
+                    app:selectionRequired="false" />
 
                 <TextView
                     android:id="@+id/tvStep2"
