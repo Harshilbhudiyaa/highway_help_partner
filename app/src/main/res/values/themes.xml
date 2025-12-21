@@ -14,5 +14,57 @@
         <item name="android:windowDrawsSystemBarBackgrounds">true</item>
     </style>
 
+
+        <style name="Widget.App.LoginOutlined" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+            <item name="boxBackgroundMode">outline</item>
+            <item name="boxStrokeWidth">1dp</item>
+            <item name="boxStrokeWidthFocused">2dp</item>
+
+            <item name="boxCornerRadiusTopStart">16dp</item>
+            <item name="boxCornerRadiusTopEnd">16dp</item>
+            <item name="boxCornerRadiusBottomStart">16dp</item>
+            <item name="boxCornerRadiusBottomEnd">16dp</item>
+
+            <item name="boxStrokeColor">#D1D5DB</item>
+            <item name="hintTextColor">#6B7280</item>
+            <item name="android:paddingTop">6dp</item>
+            <item name="android:paddingBottom">6dp</item>
+        </style>
+
+        <style name="Widget.App.PrimaryButton" parent="Widget.MaterialComponents.Button">
+            <item name="android:backgroundTint">#0B57D0</item>
+            <item name="android:textColor">#FFFFFF</item>
+            <item name="cornerRadius">16dp</item>
+            <item name="android:textStyle">bold</item>
+            <item name="android:letterSpacing">0.02</item>
+        </style>
+
+
+
+        <!-- OTP TextInputLayout -->
+        <style name="Widget.App.OTPInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+            <item name="boxBackgroundMode">outline</item>
+            <item name="boxStrokeWidth">1dp</item>
+            <item name="boxStrokeWidthFocused">2dp</item>
+            <item name="boxCornerRadiusTopStart">16dp</item>
+            <item name="boxCornerRadiusTopEnd">16dp</item>
+            <item name="boxCornerRadiusBottomStart">16dp</item>
+            <item name="boxCornerRadiusBottomEnd">16dp</item>
+
+            <item name="boxStrokeColor">#D1D5DB</item>
+            <item name="hintEnabled">false</item>
+
+            <!-- Adds nice inner padding for edit text -->
+            <item name="android:paddingTop">6dp</item>
+            <item name="android:paddingBottom">6dp</item>
+        </style>
+
+
+
+
+
+
+
+
     <style name="Theme.HighwayHelpPartner" parent="Base.Theme.HighwayHelpPartner" />
 </resources>
